@@ -1,0 +1,17 @@
+You are still encountering the "HTTP error! status: 500". As I cannot directly access your environment, it's crucial that you carefully review and perform the following checks, which are the most common causes for this error in your setup:
+
+1.  **Verify Email Credentials in `server/.env`**:
+    *   Ensure that `EMAIL_USER` and `EMAIL_PASS` in your `server/.env` file are replaced with valid Gmail credentials. Remember to use an "App Password" if you have 2-Factor Authentication (2FA) enabled on your Google account. This is the **most likely cause** if the error occurs when testing functionalities that involve sending emails (e.g., "forgot password").
+
+2.  **Check File System Permissions and Disk Space**:
+    *   Confirm that the Node.js process has full read and write permissions for the `server/data` directory (which contains `properties.json`, `users.json`, `messages.json`) and the `server/uploads` directory (for images).
+    *   Ensure there is sufficient disk space on your system.
+
+**Next Steps for You:**
+
+Please perform these checks. If the error persists after verifying these configurations, I will need more specific information to help further. This includes:
+
+*   **The exact console output from your server** when it starts and when the 500 error occurs.
+*   **The specific API endpoint and request payload** that you are sending when you encounter the 500 error.
+
+Without this additional information, I am unable to diagnose the root cause further from my end, as the issue is most likely environmental or specific to the request being made.

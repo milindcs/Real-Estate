@@ -1,0 +1,17 @@
+{
+  "name": "realestate",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install:all": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/install.ps1",
+    "dev": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/dev.ps1",
+    "build:client": "npm --prefix client run build",
+    "start:server": "npm --prefix server run start",
+    "generate:listing": "node ./scripts/generate-listing.js",
+    "generate:details": "node ./scripts/generate-details.js"
+  },
+  "dependencies": {
+    "@react-google-maps/api": "^2.20.7",
+    "openai": "^6.9.1"
+  }
+}
